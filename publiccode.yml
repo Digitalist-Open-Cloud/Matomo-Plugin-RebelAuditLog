@@ -1,0 +1,46 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Audit Log"
+url: "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-RebelAuditLog"
+platforms:
+  - web
+categories:
+  - it-security
+  - compliance-management
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "An audit log for Matomo: who changed what, and when. It can be read by super users only."
+    longDescription: |
+      Rebel Audit Log is a plugin for Matomo that records what users do to an installation:
+      logins and failed logins, changes to users and their access, API tokens, websites,
+      goals, segments, privacy settings, plugins, system settings and Tag Manager containers.
+      Each entry has the user, the IP address, the time and a sentence that tells what
+      happened. The log is stored in Matomo's database.
+    features:
+      - "Logins, failed logins, logouts and password resets"
+      - "Changes to users, access and API tokens"
+      - "Changes to websites, goals, segments and settings"
+      - "Plugins activated, deactivated and installed"
+      - "Readable by super users only"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
