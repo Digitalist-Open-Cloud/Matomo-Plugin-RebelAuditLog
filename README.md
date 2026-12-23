@@ -27,6 +27,7 @@ can be read by super users only.
 - Names anonymized with DataCleanerExtended, and its alarms added and deleted.
 - Notifications added, changed and deleted with RebelNotifications.
 - The secret of the ad conversion files of RebelAdConversions replaced.
+- Backfills of goals started and undone with RebelBackfillGoals.
 
 Each entry has the user, the IP address, the time, a sentence that tells what happened and the
 values that were sent, as details.
