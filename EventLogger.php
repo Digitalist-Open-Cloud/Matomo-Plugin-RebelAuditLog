@@ -153,6 +153,7 @@ class EventLogger
         'DataCleanerExtended.alarm.added' => 'logPiiAlarmAdded',
         'DataCleanerExtended.alarm.deleted' => 'logPiiAlarmDeleted',
         'DataCleanerExtended.anonymized' => 'logNamesAnonymized',
+        'RebelAdConversions.secret.replaced' => 'logAdConversionsSecretReplaced',
         'RebelNotifications.notification.added' => 'logNotificationAdded',
         'RebelNotifications.notification.deleted' => 'logNotificationDeleted',
         'RebelNotifications.notification.updated' => 'logNotificationUpdated',
@@ -288,6 +289,11 @@ class EventLogger
     public function logNotificationDeleted($id = ''): void
     {
         $this->log('RebelNotifications', 'notification.deleted', "Deleted notification with id {$this->toText($id)}.", ['id' => $id]);
+    }
+
+    public function logAdConversionsSecretReplaced($idSite = ''): void
+    {
+        $this->log('RebelAdConversions', 'secret.replaced', "Replaced the secret of the ad conversion files for site {$this->toText($idSite)}.", ['idSite' => $idSite]);
     }
 
     public function logFeedbackDeleted($idSite = '', $ids = []): void
