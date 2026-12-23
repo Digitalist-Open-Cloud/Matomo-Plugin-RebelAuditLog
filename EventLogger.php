@@ -156,6 +156,8 @@ class EventLogger
         'DataCleanerExtended.alarm.deleted' => 'logPiiAlarmDeleted',
         'DataCleanerExtended.anonymized' => 'logNamesAnonymized',
         'RebelAdConversions.secret.replaced' => 'logAdConversionsSecretReplaced',
+        'RebelBackfillGoals.run.started' => 'logBackfillStarted',
+        'RebelBackfillGoals.run.undone' => 'logBackfillUndone',
         'RebelNotifications.notification.added' => 'logNotificationAdded',
         'RebelNotifications.notification.deleted' => 'logNotificationDeleted',
         'RebelNotifications.notification.updated' => 'logNotificationUpdated',
@@ -286,6 +288,16 @@ class EventLogger
     public function logNotificationUpdated($id = '', $title = ''): void
     {
         $this->log('RebelNotifications', 'notification.updated', "Updated notification {$this->toText($title)} ({$this->toText($id)}).", ['id' => $id, 'title' => $title]);
+    }
+
+    public function logBackfillStarted($idSite = '', $idRun = '', $goalName = '', $startDate = '', $endDate = ''): void
+    {
+        $this->log('RebelBackfillGoals', 'run.started', "Started backfill {$this->toText($idRun)} of goal {$this->toText($goalName)} for site {$this->toText($idSite)}, from {$this->toText($startDate)} to {$this->toText($endDate)}.", ['idSite' => $idSite, 'idRun' => $idRun]);
+    }
+
+    public function logBackfillUndone($idSite = '', $idRun = '', $goalName = ''): void
+    {
+        $this->log('RebelBackfillGoals', 'run.undone', "Undid backfill {$this->toText($idRun)} of goal {$this->toText($goalName)} for site {$this->toText($idSite)}.", ['idSite' => $idSite, 'idRun' => $idRun]);
     }
 
     public function logNotificationDeleted($id = ''): void

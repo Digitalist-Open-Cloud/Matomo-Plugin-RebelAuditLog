@@ -270,6 +270,8 @@ class EventLoggerTest extends IntegrationTestCase
             ['DataCleanerExtended.alarm.added', [5, 'Email'], 'DataCleanerExtended', 'alarm.added', 'Added PII alarm Email (5).'],
             ['DataCleanerExtended.alarm.deleted', [5], 'DataCleanerExtended', 'alarm.deleted', 'Deleted PII alarm with id 5.'],
             ['RebelAdConversions.secret.replaced', [3], 'RebelAdConversions', 'secret.replaced', 'Replaced the secret of the ad conversion files for site 3.'],
+            ['RebelBackfillGoals.run.started', [3, 9, 'Signed up', '2024-03-04', '2024-03-06'], 'RebelBackfillGoals', 'run.started', 'Started backfill 9 of goal Signed up for site 3, from 2024-03-04 to 2024-03-06.'],
+            ['RebelBackfillGoals.run.undone', [3, 9, 'Signed up'], 'RebelBackfillGoals', 'run.undone', 'Undid backfill 9 of goal Signed up for site 3.'],
             ['RebelNotifications.notification.added', [7, 'Service window'], 'RebelNotifications', 'notification.added', 'Added notification Service window (7).'],
             ['RebelNotifications.notification.updated', [7, 'Service window'], 'RebelNotifications', 'notification.updated', 'Updated notification Service window (7).'],
             ['RebelNotifications.notification.deleted', [7], 'RebelNotifications', 'notification.deleted', 'Deleted notification with id 7.'],
