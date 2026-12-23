@@ -78,6 +78,8 @@ class EventLogger
         'RebelAds.deleteClient' => 'Deleted ad client with id {id}.',
         'RebelAds.updateAd' => 'Updated ad {adminTitle} ({id}) for site {idSite}.',
         'RebelAds.updateClient' => 'Updated ad client {name} ({id}).',
+        'RebelBackfillGoals.startBackfill' => 'Started a backfill of goal with id {idGoal} for site {idSite}, from {startDate} to {endDate}.',
+        'RebelBackfillGoals.undoRun' => 'Undid backfill with id {idRun} for site {idSite}.',
         'RebelExperiments.deleteExperiment' => 'Deleted experiment with id {id} for site {idSite}.',
         'RebelExperiments.insertExperiment' => 'Added experiment {name} for site {idSite}.',
         'RebelExperiments.rollOutVariant' => 'Rolled out variant {variant} of experiment with id {id} for site {idSite}.',
