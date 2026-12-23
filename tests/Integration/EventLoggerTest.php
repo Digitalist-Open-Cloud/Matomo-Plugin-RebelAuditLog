@@ -269,6 +269,7 @@ class EventLoggerTest extends IntegrationTestCase
             ['DataCleanerExtended.anonymized', ['name', '[a-z]+@[a-z.]+', '[email]', '2024-03-01', '2024-03-31', 4], 'DataCleanerExtended', 'anonymized', 'Replaced [a-z]+@[a-z.]+ with [email] in 4 names of the field name, used from 2024-03-01 to 2024-03-31.'],
             ['DataCleanerExtended.alarm.added', [5, 'Email'], 'DataCleanerExtended', 'alarm.added', 'Added PII alarm Email (5).'],
             ['DataCleanerExtended.alarm.deleted', [5], 'DataCleanerExtended', 'alarm.deleted', 'Deleted PII alarm with id 5.'],
+            ['RebelAdConversions.secret.replaced', [3], 'RebelAdConversions', 'secret.replaced', 'Replaced the secret of the ad conversion files for site 3.'],
             ['RebelNotifications.notification.added', [7, 'Service window'], 'RebelNotifications', 'notification.added', 'Added notification Service window (7).'],
             ['RebelNotifications.notification.updated', [7, 'Service window'], 'RebelNotifications', 'notification.updated', 'Updated notification Service window (7).'],
             ['RebelNotifications.notification.deleted', [7], 'RebelNotifications', 'notification.deleted', 'Deleted notification with id 7.'],
